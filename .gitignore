@@ -1,0 +1,7 @@
+# Keep release binaries in GitHub Releases, not in Git commit history
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
