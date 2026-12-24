@@ -11,9 +11,9 @@ Official public APK distribution repository for applications in the **[PUBLIC-ID
 
 | Aplikasi | Versi | Build | Package ID | Min Android | Ukuran | Unduh Langsung | Halaman & Manual Book |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| **RENEWA** | `v2.0.0` | `2` | `com.renewa.app` | Android 10+ | 5.90 MB | [renewa-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/renewa-android.apk) | [public-idn.com/renewa](https://public-idn.com/renewa) · [Manual PDF](https://public-idn.com/assets/manuals/renewa-manual-v2.0.0.pdf) |
-| **Notivo** | `v1.0.0` | `1` | `com.notivo.app` | Android 8.0+ | 8.08 MB | [notivo-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/notivo-android.apk) | [public-idn.com/notivo](https://public-idn.com/notivo) · [Manual PDF](https://public-idn.com/assets/manuals/notivo-manual-v1.0.0.pdf) |
-| **LocAI** | `v1.0.0` | `1` | `com.locai.app` | Android 7.0+ | 80.94 MB | [locai-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/locai-android.apk) | [public-idn.com/locai](https://public-idn.com/locai) · [Manual PDF](https://public-idn.com/assets/manuals/locai-manual-v1.0.0.pdf) |
+| **RENEWA** | `v2.0.0` | `2` | `com.renewa.app` | Android 10+ | 6.69 MB | [renewa-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/renewa-android.apk) | [public-idn.com/renewa](https://public-idn.com/renewa) · [Manual PDF](https://public-idn.com/assets/manuals/renewa-manual-v2.0.0.pdf) |
+| **Notivo** | `v1.0.0` | `1` | `com.notivo.app` | Android 8.0+ | 8.58 MB | [notivo-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/notivo-android.apk) | [public-idn.com/notivo](https://public-idn.com/notivo) · [Manual PDF](https://public-idn.com/assets/manuals/notivo-manual-v1.0.0.pdf) |
+| **LocAI** | `v1.0.0` | `1` | `com.locai.app` | Android 7.0+ | 82.47 MB | [locai-android.apk](https://github.com/Mordudekhai/public-idn-releases/releases/latest/download/locai-android.apk) | [public-idn.com/locai](https://public-idn.com/locai) · [Manual PDF](https://public-idn.com/assets/manuals/locai-manual-v1.0.0.pdf) |
 
 ---
 
@@ -35,9 +35,9 @@ Seluruh APK resmi PUBLIC-IDN ditandatangani dengan sertifikat rilis tunggal:
 Checksum SHA-256 file APK rilis `v2026.12` (lihat juga [`CHECKSUMS.txt`](CHECKSUMS.txt)):
 
 ```text
-45a0dadfae7a091b3a2d14f9f3fc5425975439a082666102307419c014e2bbea  renewa-android.apk
-c91999d5dd309fe4b90255f695df1f267bd7626551844d11adda9c6f36863447  notivo-android.apk
-2965fc16233278b2babb64dcfe0144230d5c709a2708e5785850479eeda876bd  locai-android.apk
+f72976e1864860d6df33f619ef45dc5d7686aeb03055ee63f3a0f9e80ecea68a  renewa-android.apk
+b62642fde3ab56f5fb8d837b0a9d0f2bb9129d7ca6100f39b83eba2b15672162  notivo-android.apk
+e0a3621260aff45f6bc4ce9198f06081949f1392509bc82207d26c7bb74bff36  locai-android.apk
 ```
 
 ---
